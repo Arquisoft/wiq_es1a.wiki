@@ -12,4 +12,4 @@ La aplicación es relizada por el equipo de desarrollo siguiente:
 ## 📋Actas de reuniones📋
 | Actas |
 |-------|
-|[Acta1]()|
+|[Acta1](https://github.com/Arquisoft/wiq_es1a/wiki/Acta-1)|
