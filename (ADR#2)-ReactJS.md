@@ -1,4 +1,4 @@
-# ADR#1: ReactJS
+# ADR#2: ReactJS
 
 El proyecto base que nos han dado utiliza ReactJS para el front-end de la aplicación, aunque es un framework con el cual no estamos familiarizados.
 
