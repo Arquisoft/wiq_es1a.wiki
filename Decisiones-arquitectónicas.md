@@ -6,9 +6,9 @@ Una Decisión Arquitectónica (AD) es una elección de diseño de software justi
 
 A tráves de los siguientes enlaces se puede acceder a cada una de las decisiones arquitectónicas tomadas para el proyecto.
 
-- (ADR#1) [JavaScript](https://github.com/Arquisoft/wiq_es1a/wiki/(ADR-%231)-JavaScript)
-- (ADR#2) [ReactJS](https://github.com/Arquisoft/wiq_es1a/wiki/(ADR-%232)-ReactJS)
-- (ADR#3) [NodeJS](https://github.com/Arquisoft/wiq_es1a/wiki/(ADR-%233)-NodeJS)
-- (ADR#4) [MongoDB](https://github.com/Arquisoft/wiq_es1a/wiki/(ADR-%234)-MongoDB)
-- (ADR#5) [Docker](https://github.com/Arquisoft/wiq_es1a/wiki/(ADR-%235)-Docker)
-- (ADR#6) [MySQL](https://github.com/Arquisoft/wiq_es1a/wiki/(ADR-%236)-MySQL)
+- (ADR #1) [JavaScript](https://github.com/Arquisoft/wiq_es1a/wiki/(ADR-%231)-JavaScript)
+- (ADR #2) [ReactJS](https://github.com/Arquisoft/wiq_es1a/wiki/(ADR-%232)-ReactJS)
+- (ADR #3) [NodeJS](https://github.com/Arquisoft/wiq_es1a/wiki/(ADR-%233)-NodeJS)
+- (ADR #4) [MongoDB](https://github.com/Arquisoft/wiq_es1a/wiki/(ADR-%234)-MongoDB)
+- (ADR #5) [Docker](https://github.com/Arquisoft/wiq_es1a/wiki/(ADR-%235)-Docker)
+- (ADR #6) [MySQL](https://github.com/Arquisoft/wiq_es1a/wiki/(ADR-%236)-MySQL)
