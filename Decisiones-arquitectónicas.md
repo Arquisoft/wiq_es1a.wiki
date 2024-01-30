@@ -11,3 +11,4 @@ A tráves de los siguientes enlaces se puede acceder a cada una de las decisione
 - (ADR#3) [NodeJS](https://github.com/Arquisoft/wiq_es1a/wiki/(ADR-%233)-NodeJS)
 - (ADR#4) [MongoDB](https://github.com/Arquisoft/wiq_es1a/wiki/(ADR-%234)-MongoDB)
 - (ADR#5) [Docker](https://github.com/Arquisoft/wiq_es1a/wiki/(ADR-%235)-Docker)
+- (ADR#6) [MySQL](https://github.com/Arquisoft/wiq_es1a/wiki/(ADR-%236)-MySQL)
