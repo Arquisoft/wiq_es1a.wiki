@@ -31,3 +31,4 @@ Para la próxima sesión a cada miembro del equipo se le ha encomendado la tarea
 - Uso de JavaScript, ReactJS y CSS para el front-end
 - Uso de NodeJS y MongoDB para el back-end
 - Uso de Docker para empaquetar y desplegar el proyecto en módulos
+- Se ha encomendado a cada miembro del grupo que escriba su nombre y UO en el Wiki para comprobar el acceso
