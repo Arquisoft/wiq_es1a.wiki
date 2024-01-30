@@ -12,4 +12,4 @@ La decisión ha sido tomada debido a que el proyecto base que nos dan ya utiliza
 Rechazada
 
 ## Consecuencias
-Como consecuencia no utilizaremos esta tecnología para nuestro proyecto.
+Como consecuencia, no utilizaremos esta tecnología para nuestro proyecto.
