@@ -1,9 +1,9 @@
-# WIQ - wiq_es1a
+# 💭WIQ - wiq_es1a💭
 
 Esta documentación corresponde al proyecto WIQ, una aplicación Web que basada en el famoso concurso de RTVE [Saber y Ganar](https://es.wikipedia.org/wiki/Saber_y_ganar). El objetivo de la aplicación es emular este concurso, dónde los usuarios se puedan registrar para jugar. El juego consiste en responder una serie de preguntas de diferentes tipos y temáticas obteniendo un premio por cada pregunta acertada.
 La aplicación es relizada por el equipo de desarrollo siguiente:
 
-## Equipo de desarrollo
+## 🔧Equipo de desarrollo🔧
 | User | UO | Github
 |------|----|--------
 |Martín Cancio Barrera | UO287561 | [Mi GitHub](https://github.com/CANCI0)
