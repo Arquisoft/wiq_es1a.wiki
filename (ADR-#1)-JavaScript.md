@@ -1,4 +1,4 @@
-# (ADR #0) JavaScript
+# (ADR #1) JavaScript
 
 ## Decisión
 Utilizaremos el lenguaje JavaScript para confeccionar tanto el front-end como el backend de la aplicación.
