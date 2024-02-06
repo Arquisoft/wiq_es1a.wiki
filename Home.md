@@ -9,6 +9,7 @@ La aplicación es relizada por el equipo de desarrollo siguiente:
 |Martín Cancio Barrera | UO287561 | [Mi GitHub](https://github.com/CANCI0)
 |Iyán Fernández Riol | UO288231 | [Mi GitHub](https://github.com/iyanfdezz)
 |Alfredo Jirout Cid | UO288443 | [Mi GitHub](https://github.com/UO288443)
+|Rodrigo García Iglesias| UO276396 | [Mi GitHub](https://github.com/Rodrox11)
 
 ## 📋Actas de reuniones📋
 | Actas |
