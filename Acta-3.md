@@ -8,8 +8,6 @@
 |Rodrigo García Iglesias|UO276396@uniovi.es
 |Alfredo Jirout Cid|UO288443@uniovi.es
 
-Un compañero del grupo ha abandonado la asignatura, por lo que no se contará con él a partir de ahora.
-
 ## 📋Tareas 
 
 ### ♻️Revisión previa
