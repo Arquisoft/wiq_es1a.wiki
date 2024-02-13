@@ -19,9 +19,10 @@ Para la próxima sesión a cada miembro del equipo se le ha asignado realizar un
 |Tarea asignada|Miembro del equipo|
 |---------|-----------|
 |API Preguntas|Martín Cancio Barrera
-||Rodrigo García Iglesias
-||Alfredo Jirout Cid
+|Front-end (IU)|Rodrigo García Iglesias
+|Front-end (IU)|Alfredo Jirout Cid
 |API Estadísticas|Iyán Fernández Riol
 
 ## ✔️Decisiones tomadas
 - Comenzar a implementar el proyecto
+- Finalizar con el despliegue del proyecto
