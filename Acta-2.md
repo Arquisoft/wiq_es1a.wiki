@@ -1,4 +1,4 @@
-# 📅Fecha de reunión 30/01/2024
+# 📅Fecha de reunión 06/02/2024
 
 ## 👨‍👨‍👦‍👦Participan en el acta 
 | Nombre | Correo |
