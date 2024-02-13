@@ -11,7 +11,7 @@
 ## 📋Tareas 
 
 ### ♻️Revisión previa
-Se han comentado los avances en el proyecto y los conocimientos adquiridos
+Se han comentado los avances en la documentación y las dificultades encontradas.
 
 ### 🏹Próxima sesión 
 Para la próxima sesión a cada miembro del equipo se le ha asignado realizar una parte del proyecto
