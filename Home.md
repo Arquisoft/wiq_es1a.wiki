@@ -12,10 +12,9 @@ La aplicación es relizada por el equipo de desarrollo siguiente:
 |Rodrigo García Iglesias| UO276396 | [Mi GitHub](https://github.com/Rodrox11)
 
 ## 📋Actas de reuniones📋
-| Actas |
-|-------|
-|[Acta 1](https://github.com/Arquisoft/wiq_es1a/wiki/Acta-1)|
-|[Acta 2](https://github.com/Arquisoft/wiq_es1a/wiki/Acta-2)|
-|[Acta 3](https://github.com/Arquisoft/wiq_es1a/wiki/Acta-3)|
-|[Acta No Presencial 1](https://github.com/Arquisoft/wiq_es1a/wiki/Acta-No-Presencial-1)|
-|[Acta 4](https://github.com/Arquisoft/wiq_es1a/wiki/Acta-4)|
+| Actas | Actas no presenciales
+|-------|-----------------------|
+|[Acta 1](https://github.com/Arquisoft/wiq_es1a/wiki/Acta-1)||
+|[Acta 2](https://github.com/Arquisoft/wiq_es1a/wiki/Acta-2)||
+|[Acta 3](https://github.com/Arquisoft/wiq_es1a/wiki/Acta-3)||[Acta No Presencial 1](https://github.com/Arquisoft/wiq_es1a/wiki/Acta-No-Presencial-1)|
+|[Acta 4](https://github.com/Arquisoft/wiq_es1a/wiki/Acta-4)||
