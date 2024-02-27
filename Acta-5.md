@@ -12,7 +12,7 @@ Un compañero no ha podido asistir por enfermedad.
 ## 📋Tareas 
 
 ### ♻️Revisión previa
-Se ha revisado la corrección de la documentación.
+Se ha revisado la corrección de la documentación y el progreso en la implementación.
 
 ### 🏹Próxima sesión 
 Para la próxima sesión se nos ha encomendado acabar de corregir ciertos diagramas y comenzar a implementar la UI.
