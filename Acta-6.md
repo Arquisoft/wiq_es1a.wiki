@@ -6,6 +6,7 @@
 |Martín Cancio Barrera|UO287561@uniovi.es
 |Iyán Fernández Riol|UO288231@uniovi.es
 |Alfredo Jirout Cid|UO288443@uniovi.es
+|Rodrigo García Iglesias|UO276396@uniovi.es
 
 ## 📋Tareas 
 
