@@ -7,8 +7,6 @@
 |Iyán Fernández Riol|UO288231@uniovi.es
 |Alfredo Jirout Cid|UO288443@uniovi.es
 
-Un compañero no ha podido asistir por enfermedad.
-
 ## 📋Tareas 
 
 ### ♻️Revisión previa
