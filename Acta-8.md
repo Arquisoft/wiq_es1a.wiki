@@ -7,7 +7,7 @@
 |Iyán Fernández Riol|UO288231@uniovi.es
 |Rodrigo García Iglesias|UO276396@uniovi.es
 
-🚨Se ha expulsado a un compañero del grupo por no considerar suficientes sus aportaciones.🤣🤣🤣🤣🤣🤣🤣
+🚨Se ha expulsado a un compañero del grupo por no considerar suficientes sus aportaciones.
 
 ## 📋Tareas 
 
