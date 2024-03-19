@@ -20,4 +20,5 @@ La aplicación es relizada por el equipo de desarrollo siguiente:
 |[Acta 4](https://github.com/Arquisoft/wiq_es1a/wiki/Acta-4)||
 |[Acta 5](https://github.com/Arquisoft/wiq_es1a/wiki/Acta-5)||
 |[Acta 6](https://github.com/Arquisoft/wiq_es1a/wiki/Acta-6)|[Acta 6 No Presencial](https://github.com/Arquisoft/wiq_es1a/wiki/Acta-6-No-Presencial)|
-|[Acta 6](https://github.com/Arquisoft/wiq_es1a/wiki/Acta-7)||
+|[Acta 7](https://github.com/Arquisoft/wiq_es1a/wiki/Acta-7)||
+|[Acta 8](https://github.com/Arquisoft/wiq_es1a/wiki/Acta-8)||
