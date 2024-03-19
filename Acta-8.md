@@ -19,7 +19,7 @@ Para la próxima sesión iremos desarrollando varias características opcionales
 |---------|-----------|
 |Mejorar el generador de preguntas|Martín Cancio Barrera
 |Gestión de usuarios|Rodrigo García Iglesias
-|Añadir estadísticas para otros modos de juego|Iyán Fernández Riol
+|Mejorar el sistema de estadísticas|Iyán Fernández Riol
 
 ## ✔️Decisiones tomadas
 Continuar desarollando características opcionales del juego.
