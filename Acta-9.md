@@ -22,4 +22,4 @@ Para la próxima sesión, se terminarán de pulir algunos detalles y se desplega
 |Desplegar la aplicación|Iyán Fernández Riol
 
 ## ✔️Decisiones tomadas
-Desplegar la aplicación lo antes posible para evitar problemas
+Desplegar la aplicación lo antes posible para evitar problemas.
