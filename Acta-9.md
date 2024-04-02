@@ -10,7 +10,7 @@
 ## 📋Tareas 
 
 ### ♻️Revisión previa
-Se ha revisado el avance de los compañeros
+Se han revisado las últimas funcionalidades añadidas antes del tercer entregable y el cambio de UI.
 
 ### 🏹Próxima sesión 
 Para la próxima sesión, se terminarán de pulir algunos detalles y se desplegará la aplicación.
@@ -22,4 +22,4 @@ Para la próxima sesión, se terminarán de pulir algunos detalles y se desplega
 |Desplegar la aplicación|Iyán Fernández Riol
 
 ## ✔️Decisiones tomadas
-Desplegar el proyecto lo antes posible para evitar problemas
+Desplegar la aplicación lo antes posible para evitar problemas
