@@ -1,4 +1,4 @@
-# (ADR #0) NodeJS
+# (ADR #3) NodeJS
 
 ## Decisión
 Utilizaremos el framework NodeJS para realizar el backend de la aplicación.
