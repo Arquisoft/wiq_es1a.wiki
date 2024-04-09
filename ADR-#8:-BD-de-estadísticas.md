@@ -1,5 +1,4 @@
-# ADR #7: Chakra UI
-
+# ADR #8: BD de estadísticas
 El proyecto almacenaba los datos de las partidas en la BD de los usuarios y las calculaba en local, pero consideramos este planteamiento ineficiente ante grandes volúmenes de usuarios.
 
 ## Decisión
