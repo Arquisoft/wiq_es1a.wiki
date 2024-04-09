@@ -4,7 +4,7 @@ Una Decisión Arquitectónica (AD) es una elección de diseño de software justi
 
 ## 🔗Enlaces a las decisiones arquitectónicas
 
-A tráves de los siguientes enlaces se puede acceder a cada una de las decisiones arquitectónicas tomadas para el proyecto.
+A través de los siguientes enlaces se puede acceder a cada una de las decisiones arquitectónicas tomadas para el proyecto.
 
 - (ADR #1) [JavaScript](https://github.com/Arquisoft/wiq_es1a/wiki/(ADR-%231)-JavaScript)
 - (ADR #2) [ReactJS](https://github.com/Arquisoft/wiq_es1a/wiki/(ADR-%232)-ReactJS)
@@ -13,4 +13,4 @@ A tráves de los siguientes enlaces se puede acceder a cada una de las decisione
 - (ADR #5) [Docker](https://github.com/Arquisoft/wiq_es1a/wiki/(ADR-%235)-Docker)
 - (ADR #6) [MySQL](https://github.com/Arquisoft/wiq_es1a/wiki/(ADR-%236)-MySQL)
 - (ADR #7) [Chakra UI](https://github.com/Arquisoft/wiq_es1a/wiki/(ADR-%237)-Chakra-UI)
-- (ADR #8) [BD de estadísticas](https://github.com/Arquisoft/wiq_es1a/wiki/((ADR-%238)-BD-de-estadísticas)
+- (ADR #8) [BD de estadísticas](https://github.com/Arquisoft/wiq_es1a/wiki/(ADR-%238)-BD-de-estadísticas)
