@@ -19,7 +19,7 @@ Se quiere terminar la funcionalidad completa de la aplicación de cara a la entr
 |---------|-----------|
 |Tests de question service y documentación|Martín Cancio Barrera
 |Paginación y documentación|Rodrigo García Iglesias
-|Tests de grupos, documentación|Iyán Fernández Riol
+|Arreglo de la interfaz de grupos y documentación|Iyán Fernández Riol
 
 ## ✔️Decisiones tomadas
 Acabar la aplicación de cara a la entrega final
