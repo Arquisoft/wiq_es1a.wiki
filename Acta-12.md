@@ -13,13 +13,13 @@
 Se han revisado todos los avances en el proyecto
 
 ### 🏹Próxima sesión 
-Preparar la presentación de cara al año que viene.
+Desplegar la última versión del proyecto. Preparar la presentación de cara a la semana que viene.
 
 |Tarea asignada|Miembro del equipo|
 |---------|-----------|
-|Preparar la presentación|Martín Cancio Barrera
-|Preparar la presentación|Rodrigo García Iglesias
-|Preparar la presentación|Iyán Fernández Riol
+|Preparar la presentación, desplegar aplicación|Martín Cancio Barrera
+|Preparar la presentación, desplegar aplicación|Rodrigo García Iglesias
+|Preparar la presentación, desplegar aplicación|Iyán Fernández Riol
 
 ## ✔️Decisiones tomadas
-Realizar la presentación de cara a la semana que viene
+Realizar la presentación de cara a la semana que viene y desplegar la aplicación final.
